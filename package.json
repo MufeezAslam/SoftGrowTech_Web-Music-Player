@@ -1,0 +1,16 @@
+{
+  "name": "noir-player",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["player-react"],
+  "scripts": {
+    "dev": "npm run dev --workspace=player-react",
+    "build": "npm run build --workspace=player-react",
+    "test": "npm run test --workspace=player-react",
+    "lint": "npm run lint --workspace=player-react",
+    "preview": "npm run preview --workspace=player-react"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
